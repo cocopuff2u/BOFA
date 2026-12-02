@@ -1,19 +1,19 @@
 EdgeInsiderVersions:
-  last_updated: December 01, 2026 08:36 AM EST
+  last_updated: December 02, 2026 07:08 AM EST
   Version:
   - Channel: current
     Date: November 25, 2026 09:13 PM EST
     Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/29fb8188-da01-426d-ae95-74e0cd91b45e/MicrosoftEdge-158.0.4370.45.pkg
     Version: 158.0.4370.45
   - Channel: canary
-    Date: December 01, 2026 12:50 PM EST
-    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/02a539ed-9020-47d6-b8c5-eaa56e699add/MicrosoftEdgeCanary-160.0.4437.0.pkg
-    Version: 160.0.4437.0
+    Date: December 01, 2026 10:07 PM EST
+    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ccab5e5a-d49f-42cd-a3b7-bf97719af175/MicrosoftEdgeCanary-160.0.4438.0.pkg
+    Version: 160.0.4438.0
   - Channel: dev
-    Date: November 24, 2026 08:19 PM EST
-    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/fe02ee44-07bd-4f30-a023-0038d68a3b54/MicrosoftEdgeDev-160.0.4416.0.pkg
-    Version: 160.0.4416.0
+    Date: December 01, 2026 07:56 PM EST
+    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9611fae-2d87-4e36-9483-789d4c07b6b2/MicrosoftEdgeDev-160.0.4435.0.pkg
+    Version: 160.0.4435.0
   - Channel: beta
-    Date: November 21, 2026 12:27 AM EST
-    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/793f8bb6-96c8-40b6-a7b2-f7ae830c903e/MicrosoftEdgeBeta-159.0.4402.13.pkg
-    Version: 159.0.4402.13
+    Date: December 01, 2026 08:15 PM EST
+    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0823a87d-2f91-4bde-a30e-b63b0e2dee31/MicrosoftEdgeBeta-159.0.4402.36.pkg
+    Version: 159.0.4402.36
