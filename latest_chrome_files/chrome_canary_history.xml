@@ -1,10 +1,24 @@
 <?xml version="1.0" ?>
 <releases>
-  <last_updated>December 02, 2026 07:09 AM EST</last_updated>
+  <last_updated>December 03, 2026 10:29 AM EST</last_updated>
+  <release>
+    <version>161.0.8198.0</version>
+    <release_date>December 03, 2026 08:17 AM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>100%</fraction>
+    <fraction_group>2</fraction_group>
+  </release>
+  <release>
+    <version>161.0.8197.0</version>
+    <release_date>December 02, 2026 08:12 PM</release_date>
+    <end_date>December 03, 2026 08:17 AM</end_date>
+    <fraction>100%</fraction>
+    <fraction_group>2</fraction_group>
+  </release>
   <release>
     <version>161.0.8196.0</version>
     <release_date>December 02, 2026 08:13 AM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>December 02, 2026 08:12 PM</end_date>
     <fraction>100%</fraction>
     <fraction_group>2</fraction_group>
   </release>

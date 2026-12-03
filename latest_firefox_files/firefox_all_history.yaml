@@ -1,5 +1,25 @@
-last_updated: December 02, 2026 07:08 AM EST
+last_updated: December 03, 2026 10:29 AM EST
 releases:
+- key: firefox-161.0.1
+  build_number: 1
+  category: stability
+  date: '2026-12-02'
+  description: null
+  is_security_driven: false
+  product: firefox
+  version: 161.0.1
+  download_pkg: https://ftp.mozilla.org/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.pkg
+  download_dmg: https://ftp.mozilla.org/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg
+- key: firefox-162.0b5
+  build_number: 1
+  category: dev
+  date: '2026-12-02'
+  description: null
+  is_security_driven: false
+  product: firefox
+  version: 162.0b5
+  download_pkg: https://ftp.mozilla.org/pub/firefox/releases/162.0b5/mac/en-US/Firefox%20162.0b5.pkg
+  download_dmg: https://ftp.mozilla.org/pub/firefox/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg
 - key: firefox-162.0b4
   build_number: 1
   category: dev

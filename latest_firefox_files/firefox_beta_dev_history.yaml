@@ -1,5 +1,9 @@
-last_updated: December 02, 2026 07:08 AM EST
+last_updated: December 03, 2026 10:29 AM EST
 releases:
+- version: 162.0b5
+  date: '2026-12-02'
+  download_pkg: https://ftp.mozilla.org/pub/firefox/releases/162.0b5/mac/en-US/Firefox%20162.0b5.pkg
+  download_dmg: https://ftp.mozilla.org/pub/firefox/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg
 - version: 162.0b4
   date: '2026-11-30'
   download_pkg: https://ftp.mozilla.org/pub/firefox/releases/162.0b4/mac/en-US/Firefox%20162.0b4.pkg
