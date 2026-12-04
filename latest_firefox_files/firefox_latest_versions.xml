@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
 <mac_versions>
-  <last_updated>December 03, 2026 10:29 AM EST</last_updated>
+  <last_updated>December 04, 2026 03:49 AM EST</last_updated>
   <stable>
     <version>161.0.1</version>
     <release_time>December 02, 2026 12:00 AM EST</release_time>
@@ -22,8 +22,8 @@
     <download>https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/mac/en-US/Firefox%20153.8.0esr.pkg</download>
   </esr>
   <nightly>
-    <version>163.0a1</version>
-    <release_time>November 19, 2026 12:00 AM EST</release_time>
-    <download>https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-central/firefox-163.0a1.en-US.mac.pkg</download>
+    <version>164.0a1</version>
+    <release_time>December 03, 2026 12:00 AM EST</release_time>
+    <download>https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-central/firefox-164.0a1.en-US.mac.pkg</download>
   </nightly>
 </mac_versions>
