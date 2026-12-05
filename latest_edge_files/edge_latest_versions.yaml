@@ -1,5 +1,5 @@
 EdgeInsiderVersions:
-  last_updated: December 04, 2026 12:37 PM EST
+  last_updated: December 04, 2026 07:27 PM EST
   Version:
   - Channel: current
     Date: December 03, 2026 09:29 PM EST
@@ -14,6 +14,6 @@ EdgeInsiderVersions:
     Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9611fae-2d87-4e36-9483-789d4c07b6b2/MicrosoftEdgeDev-160.0.4435.0.pkg
     Version: 160.0.4435.0
   - Channel: beta
-    Date: December 01, 2026 08:15 PM EST
-    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0823a87d-2f91-4bde-a30e-b63b0e2dee31/MicrosoftEdgeBeta-159.0.4402.36.pkg
-    Version: 159.0.4402.36
+    Date: December 04, 2026 05:58 PM EST
+    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac99e15d-4d6a-4dd3-bcae-bacf3d42374b/MicrosoftEdgeBeta-159.0.4402.43.pkg
+    Version: 159.0.4402.43

@@ -1,5 +1,5 @@
 {
-  "last_updated": "December 04, 2026 12:37 PM EST",
+  "last_updated": "December 04, 2026 07:27 PM EST",
   "stable": {
     "version": "158.0.8127.108",
     "time": "December 01, 2026 07:43 PM EST",
@@ -16,18 +16,18 @@
     "download_link": "https://dl.google.com/chrome/mac/beta/accept_tos%3Dhttps%253A%252F%252Fwww.google.com%252Fintl%252Fen_ph%252Fchrome%252Fterms%252F%26_and_accept_tos%3Dhttps%253A%252F%252Fpolicies.google.com%252Fterms/googlechrome.pkg"
   },
   "dev": {
-    "version": "160.0.8171.0",
-    "time": "November 20, 2026 05:46 PM EST",
+    "version": "161.0.8198.0",
+    "time": "December 04, 2026 05:59 PM EST",
     "download_link": "https://dl.google.com/chrome/mac/universal/dev/googlechromedev.dmg"
   },
   "canary": {
-    "version": "161.0.8200.0",
-    "time": "December 04, 2026 09:24 AM EST",
+    "version": "161.0.8201.0",
+    "time": "December 04, 2026 08:42 PM EST",
     "download_link": "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg"
   },
   "canary_asan": {
-    "version": "161.0.8200.1",
-    "time": "December 04, 2026 10:02 AM EST",
+    "version": "161.0.8201.1",
+    "time": "December 04, 2026 10:05 PM EST",
     "download_link": "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg"
   }
 }

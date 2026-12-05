@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 04, 2026 12:37 PM EST</last_updated>
+  <last_updated>December 04, 2026 07:27 PM EST</last_updated>
   <Version>
     <Channel>current</Channel>
     <Date>December 03, 2026 09:29 PM EST</Date>
@@ -21,8 +21,8 @@
   </Version>
   <Version>
     <Channel>beta</Channel>
-    <Date>December 01, 2026 08:15 PM EST</Date>
-    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0823a87d-2f91-4bde-a30e-b63b0e2dee31/MicrosoftEdgeBeta-159.0.4402.36.pkg</Location>
-    <Version>159.0.4402.36</Version>
+    <Date>December 04, 2026 05:58 PM EST</Date>
+    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac99e15d-4d6a-4dd3-bcae-bacf3d42374b/MicrosoftEdgeBeta-159.0.4402.43.pkg</Location>
+    <Version>159.0.4402.43</Version>
   </Version>
 </EdgeInsiderVersions>
