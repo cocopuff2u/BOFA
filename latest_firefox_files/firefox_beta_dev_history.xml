@@ -1,6 +1,12 @@
 <?xml version='1.0' encoding='utf8'?>
 <firefox_beta_dev_history>
-  <last_updated>December 07, 2026 09:37 AM EST</last_updated>
+  <last_updated>December 07, 2026 10:55 PM EST</last_updated>
+  <release>
+    <version>163.0b1</version>
+    <date>2026-12-07</date>
+    <download_pkg>https://ftp.mozilla.org/pub/firefox/releases/163.0b1/mac/en-US/Firefox%20163.0b1.pkg</download_pkg>
+    <download_dmg>https://ftp.mozilla.org/pub/firefox/releases/163.0b1/mac/en-US/Firefox%20163.0b1.dmg</download_dmg>
+  </release>
   <release>
     <version>162.0b5</version>
     <date>2026-12-02</date>

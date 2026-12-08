@@ -1,19 +1,19 @@
 {
-  "last_updated": "December 07, 2026 09:37 AM EST",
+  "last_updated": "December 07, 2026 10:55 PM EST",
   "stable": {
     "version": "161.0.1",
     "release_time": "December 02, 2026 12:00 AM EST",
     "download": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.pkg"
   },
   "beta": {
-    "version": "162.0b5",
-    "release_time": "December 02, 2026 12:00 AM EST",
-    "download": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0b5/mac/en-US/Firefox%20162.0b5.pkg"
+    "version": "163.0b1",
+    "release_time": "December 07, 2026 12:00 AM EST",
+    "download": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b1/mac/en-US/Firefox%20163.0b1.pkg"
   },
   "dev": {
-    "version": "162.0b5",
-    "release_time": "December 02, 2026 12:00 AM EST",
-    "download": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg"
+    "version": "163.0b1",
+    "release_time": "December 07, 2026 12:00 AM EST",
+    "download": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b1/mac/en-US/Firefox%20163.0b1.dmg"
   },
   "esr": {
     "version": "153.8.0",
