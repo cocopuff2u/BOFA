@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 08, 2026 10:06 AM EST</last_updated>
+  <last_updated>December 08, 2026 08:34 PM EST</last_updated>
   <Version>
     <Channel>current</Channel>
     <Date>December 03, 2026 09:29 PM EST</Date>
@@ -9,9 +9,9 @@
   </Version>
   <Version>
     <Channel>canary</Channel>
-    <Date>December 07, 2026 10:07 PM EST</Date>
-    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f688dedb-de3e-42bc-a62c-bb0ee3efca7a/MicrosoftEdgeCanary-161.0.4451.0.pkg</Location>
-    <Version>161.0.4451.0</Version>
+    <Date>December 09, 2026 12:16 AM EST</Date>
+    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc165aa7-5f90-4baa-836a-bc71c1800d54/MicrosoftEdgeCanary-161.0.4453.0.pkg</Location>
+    <Version>161.0.4453.0</Version>
   </Version>
   <Version>
     <Channel>dev</Channel>
