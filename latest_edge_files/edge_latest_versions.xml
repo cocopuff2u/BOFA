@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 09, 2026 09:03 AM EST</last_updated>
+  <last_updated>December 10, 2026 12:24 AM EST</last_updated>
   <Version>
     <Channel>current</Channel>
     <Date>December 03, 2026 09:29 PM EST</Date>
@@ -9,15 +9,15 @@
   </Version>
   <Version>
     <Channel>canary</Channel>
-    <Date>December 09, 2026 12:16 AM EST</Date>
-    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc165aa7-5f90-4baa-836a-bc71c1800d54/MicrosoftEdgeCanary-161.0.4453.0.pkg</Location>
-    <Version>161.0.4453.0</Version>
+    <Date>December 10, 2026 12:51 AM EST</Date>
+    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c3964dd9-4f47-4c31-b439-c36153696100/MicrosoftEdgeCanary-161.0.4454.0.pkg</Location>
+    <Version>161.0.4454.0</Version>
   </Version>
   <Version>
     <Channel>dev</Channel>
-    <Date>December 01, 2026 07:56 PM EST</Date>
-    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9611fae-2d87-4e36-9483-789d4c07b6b2/MicrosoftEdgeDev-160.0.4435.0.pkg</Location>
-    <Version>160.0.4435.0</Version>
+    <Date>December 09, 2026 06:28 PM EST</Date>
+    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3988fda8-3fc0-4fc4-91b8-6f51b07a603c/MicrosoftEdgeDev-161.0.4451.0.pkg</Location>
+    <Version>161.0.4451.0</Version>
   </Version>
   <Version>
     <Channel>beta</Channel>

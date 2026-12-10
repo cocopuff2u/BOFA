@@ -1,6 +1,18 @@
 {
-  "last_updated": "December 09, 2026 09:02 AM EST",
+  "last_updated": "December 10, 2026 12:24 AM EST",
   "releases": [
+    {
+      "key": "firefox-163.0b2",
+      "build_number": 1,
+      "category": "dev",
+      "date": "2026-12-09",
+      "description": null,
+      "is_security_driven": false,
+      "product": "firefox",
+      "version": "163.0b2",
+      "download_pkg": "https://ftp.mozilla.org/pub/firefox/releases/163.0b2/mac/en-US/Firefox%20163.0b2.pkg",
+      "download_dmg": "https://ftp.mozilla.org/pub/firefox/releases/163.0b2/mac/en-US/Firefox%20163.0b2.dmg"
+    },
     {
       "key": "firefox-115.47.0esr",
       "build_number": 1,
