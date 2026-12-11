@@ -1,11 +1,11 @@
 <?xml version="1.0" ?>
 <EdgeInsiderVersions>
-  <last_updated>December 10, 2026 04:45 PM EST</last_updated>
+  <last_updated>December 11, 2026 06:18 AM EST</last_updated>
   <Version>
     <Channel>current</Channel>
-    <Date>December 03, 2026 09:29 PM EST</Date>
-    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/055d4b52-0a26-424a-bd8c-e1a26c5072bf/MicrosoftEdge-158.0.4370.61.pkg</Location>
-    <Version>158.0.4370.61</Version>
+    <Date>December 10, 2026 10:00 PM EST</Date>
+    <Location>https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/511a859a-8e58-4a29-a57e-a2a80dc94ae1/MicrosoftEdge-159.0.4402.55.pkg</Location>
+    <Version>159.0.4402.55</Version>
   </Version>
   <Version>
     <Channel>canary</Channel>
