@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <safari_versions>
-  <last_updated>December 14, 2026 10:07 AM EST</last_updated>
+  <last_updated>December 15, 2026 07:23 AM EST</last_updated>
   <release>
     <os>BigSur</os>
     <version>16.6.1</version>
@@ -45,9 +45,9 @@
   </release>
   <release>
     <os>Sequoia</os>
-    <version>27.2</version>
-    <URL>https://swcdn.apple.com/content/downloads/25/51/142-16627-A_JG5A2COHXE/x6z57pre8oaub603whpxyp1vk8jjo2b59l/Safari27.2SequoiaAuto.pkg</URL>
-    <Size>233.13 MB</Size>
-    <PostDate>October 26, 2026 06:44 PM</PostDate>
+    <version>27.3</version>
+    <URL>https://swcdn.apple.com/content/downloads/02/02/142-43846-A_RQJW45297T/4c644fxoqk3pgtza8jv2hj3dsz6zwg7iwp/Safari27.3SequoiaAuto.pkg</URL>
+    <Size>237.03 MB</Size>
+    <PostDate>December 14, 2026 11:44 PM</PostDate>
   </release>
 </safari_versions>

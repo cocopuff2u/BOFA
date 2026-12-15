@@ -1,5 +1,5 @@
 safari_versions:
-  last_updated: December 14, 2026 10:07 AM EST
+  last_updated: December 15, 2026 07:23 AM EST
   release:
   - os: BigSur
     version: 16.6.1
@@ -32,7 +32,7 @@ safari_versions:
     Size: 220.03 MB
     PostDate: August 18, 2026 05:08 PM
   - os: Sequoia
-    version: '27.2'
-    URL: https://swcdn.apple.com/content/downloads/25/51/142-16627-A_JG5A2COHXE/x6z57pre8oaub603whpxyp1vk8jjo2b59l/Safari27.2SequoiaAuto.pkg
-    Size: 233.13 MB
-    PostDate: October 26, 2026 06:44 PM
+    version: '27.3'
+    URL: https://swcdn.apple.com/content/downloads/02/02/142-43846-A_RQJW45297T/4c644fxoqk3pgtza8jv2hj3dsz6zwg7iwp/Safari27.3SequoiaAuto.pkg
+    Size: 237.03 MB
+    PostDate: December 14, 2026 11:44 PM

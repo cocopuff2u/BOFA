@@ -1,6 +1,6 @@
 {
     "safari_versions": {
-        "last_updated": "December 14, 2026 10:07 AM EST",
+        "last_updated": "December 15, 2026 07:23 AM EST",
         "Safari_Technology_Preview": [
             {
                 "macos": "27",
@@ -20,14 +20,8 @@
         "release": [
             {
                 "major_version": "27",
-                "full_version": "27.2 (20625.2.8)",
-                "released": "October 26, 2026",
-                "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_2-release-notes"
-            },
-            {
-                "major_version": "27",
-                "full_version": "27.3 beta (20626.1.29)",
-                "released": "December 7, 2026",
+                "full_version": "27.3 (20626.1.29)",
+                "released": "December 14, 2026",
                 "release_notes": "https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes"
             },
             {
