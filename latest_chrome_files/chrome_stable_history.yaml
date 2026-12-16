@@ -1,8 +1,63 @@
-last_updated: December 16, 2026 12:43 PM EST
+last_updated: December 16, 2026 06:41 PM EST
 releases:
 - version: 159.0.8154.107
-  release_date: December 15, 2026 09:44 PM
+  release_date: December 16, 2026 06:44 PM
   end_date: N/A
+  fraction: 24.75%
+  fraction_group: '200'
+- version: 159.0.8154.109
+  release_date: December 16, 2026 06:44 PM
+  end_date: N/A
+  fraction: 0.5%
+  fraction_group: '200'
+- version: 159.0.8154.59
+  release_date: December 16, 2026 06:44 PM
+  end_date: N/A
+  fraction: 49.5%
+  fraction_group: '200'
+- version: 159.0.8154.60
+  release_date: December 16, 2026 06:44 PM
+  end_date: N/A
+  fraction: 24.75%
+  fraction_group: '200'
+- version: 160.0.8195.44
+  release_date: December 16, 2026 06:44 PM
+  end_date: N/A
+  fraction: 0.5%
+  fraction_group: '200'
+- version: 160.0.8195.45
+  release_date: December 16, 2026 06:44 PM
+  end_date: N/A
+  fraction: 0%
+  fraction_group: '200'
+- version: 158.0.8127.110
+  release_date: December 16, 2026 06:04 PM
+  end_date: N/A
+  fraction: 0%
+  fraction_group: '200'
+- version: 159.0.8154.107
+  release_date: December 16, 2026 06:04 PM
+  end_date: December 16, 2026 06:44 PM
+  fraction: 25%
+  fraction_group: '200'
+- version: 159.0.8154.59
+  release_date: December 16, 2026 06:04 PM
+  end_date: December 16, 2026 06:44 PM
+  fraction: 50%
+  fraction_group: '200'
+- version: 159.0.8154.60
+  release_date: December 16, 2026 06:04 PM
+  end_date: December 16, 2026 06:44 PM
+  fraction: 25%
+  fraction_group: '200'
+- version: 160.0.8195.19
+  release_date: December 16, 2026 06:04 PM
+  end_date: December 16, 2026 06:44 PM
+  fraction: 0%
+  fraction_group: '200'
+- version: 159.0.8154.107
+  release_date: December 15, 2026 09:44 PM
+  end_date: December 16, 2026 06:04 PM
   fraction: 24.75%
   fraction_group: '200'
 - version: 159.0.8154.108
@@ -12,12 +67,12 @@ releases:
   fraction_group: '199'
 - version: 159.0.8154.59
   release_date: December 15, 2026 09:44 PM
-  end_date: N/A
+  end_date: December 16, 2026 06:04 PM
   fraction: 49.5%
   fraction_group: '200'
 - version: 159.0.8154.60
   release_date: December 15, 2026 09:44 PM
-  end_date: N/A
+  end_date: December 16, 2026 06:04 PM
   fraction: 24.75%
   fraction_group: '200'
 - version: 159.0.8154.59
@@ -52,7 +107,7 @@ releases:
   fraction_group: '200'
 - version: 158.0.8127.110
   release_date: December 09, 2026 07:56 PM
-  end_date: N/A
+  end_date: December 16, 2026 06:04 PM
   fraction: 0.5%
   fraction_group: '200'
 - version: 159.0.8154.58
@@ -62,7 +117,7 @@ releases:
   fraction_group: '200'
 - version: 160.0.8195.19
   release_date: December 09, 2026 07:56 PM
-  end_date: N/A
+  end_date: December 16, 2026 06:04 PM
   fraction: 0.5%
   fraction_group: '200'
 - version: 158.0.8127.108

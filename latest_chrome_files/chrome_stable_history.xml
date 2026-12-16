@@ -1,10 +1,87 @@
 <?xml version="1.0" ?>
 <releases>
-  <last_updated>December 16, 2026 12:43 PM EST</last_updated>
+  <last_updated>December 16, 2026 06:41 PM EST</last_updated>
+  <release>
+    <version>159.0.8154.107</version>
+    <release_date>December 16, 2026 06:44 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>24.75%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>159.0.8154.109</version>
+    <release_date>December 16, 2026 06:44 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>0.5%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>159.0.8154.59</version>
+    <release_date>December 16, 2026 06:44 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>49.5%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>159.0.8154.60</version>
+    <release_date>December 16, 2026 06:44 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>24.75%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>160.0.8195.44</version>
+    <release_date>December 16, 2026 06:44 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>0.5%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>160.0.8195.45</version>
+    <release_date>December 16, 2026 06:44 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>0%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>158.0.8127.110</version>
+    <release_date>December 16, 2026 06:04 PM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>0%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>159.0.8154.107</version>
+    <release_date>December 16, 2026 06:04 PM</release_date>
+    <end_date>December 16, 2026 06:44 PM</end_date>
+    <fraction>25%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>159.0.8154.59</version>
+    <release_date>December 16, 2026 06:04 PM</release_date>
+    <end_date>December 16, 2026 06:44 PM</end_date>
+    <fraction>50%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>159.0.8154.60</version>
+    <release_date>December 16, 2026 06:04 PM</release_date>
+    <end_date>December 16, 2026 06:44 PM</end_date>
+    <fraction>25%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
+  <release>
+    <version>160.0.8195.19</version>
+    <release_date>December 16, 2026 06:04 PM</release_date>
+    <end_date>December 16, 2026 06:44 PM</end_date>
+    <fraction>0%</fraction>
+    <fraction_group>200</fraction_group>
+  </release>
   <release>
     <version>159.0.8154.107</version>
     <release_date>December 15, 2026 09:44 PM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>December 16, 2026 06:04 PM</end_date>
     <fraction>24.75%</fraction>
     <fraction_group>200</fraction_group>
   </release>
@@ -18,14 +95,14 @@
   <release>
     <version>159.0.8154.59</version>
     <release_date>December 15, 2026 09:44 PM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>December 16, 2026 06:04 PM</end_date>
     <fraction>49.5%</fraction>
     <fraction_group>200</fraction_group>
   </release>
   <release>
     <version>159.0.8154.60</version>
     <release_date>December 15, 2026 09:44 PM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>December 16, 2026 06:04 PM</end_date>
     <fraction>24.75%</fraction>
     <fraction_group>200</fraction_group>
   </release>
@@ -74,7 +151,7 @@
   <release>
     <version>158.0.8127.110</version>
     <release_date>December 09, 2026 07:56 PM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>December 16, 2026 06:04 PM</end_date>
     <fraction>0.5%</fraction>
     <fraction_group>200</fraction_group>
   </release>
@@ -88,7 +165,7 @@
   <release>
     <version>160.0.8195.19</version>
     <release_date>December 09, 2026 07:56 PM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>December 16, 2026 06:04 PM</end_date>
     <fraction>0.5%</fraction>
     <fraction_group>200</fraction_group>
   </release>
