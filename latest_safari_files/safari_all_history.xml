@@ -1,9 +1,15 @@
 <?xml version="1.0" ?>
 <safari_all_history>
-  <last_updated>December 16, 2026 01:15 AM EST</last_updated>
+  <last_updated>December 16, 2026 12:43 PM EST</last_updated>
   <release>
     <major_version>27</major_version>
-    <full_version>27.3 (20626.1.29)</full_version>
+    <full_version>27.4 beta (20626.2.3)</full_version>
+    <released>December 15, 2026</released>
+    <release_notes>https://developer.apple.com/documentation/safari-release-notes/safari-27_4-release-notes</release_notes>
+  </release>
+  <release>
+    <major_version>27</major_version>
+    <full_version>27.3 (20626.1.17)</full_version>
     <released>December 14, 2026</released>
     <release_notes>https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes</release_notes>
   </release>

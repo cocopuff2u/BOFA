@@ -1,5 +1,5 @@
 safari_versions:
-  last_updated: December 16, 2026 01:15 AM EST
+  last_updated: December 16, 2026 12:43 PM EST
   Safari_Technology_Preview:
   - macos: '27'
     version: '1'
@@ -13,9 +13,13 @@ safari_versions:
     ReleaseNotes: https://developer.apple.com/documentation/ios-ipados-release-notes
   release:
   - major_version: '27'
-    full_version: 27.3 (20626.1.29)
+    full_version: 27.3 (20626.1.17)
     released: December 14, 2026
     release_notes: https://developer.apple.com/documentation/safari-release-notes/safari-27_3-release-notes
+  - major_version: '27'
+    full_version: 27.4 beta (20626.2.3)
+    released: December 15, 2026
+    release_notes: https://developer.apple.com/documentation/safari-release-notes/safari-27_4-release-notes
   - major_version: '26'
     full_version: 26.6 (20624.4.5)
     released: July 27, 2026
