@@ -4,22 +4,22 @@ beta:
   version: 161.0.8219.4
 canary:
   download_link: https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg
-  time: December 17, 2026 09:14 AM EST
-  version: 162.0.8222.0
+  time: December 17, 2026 09:19 PM EST
+  version: 162.0.8223.0
 canary_asan:
   download_link: https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg
-  time: December 17, 2026 10:25 AM EST
-  version: 162.0.8222.1
+  time: December 17, 2026 09:39 PM EST
+  version: 162.0.8223.1
 dev:
   download_link: https://dl.google.com/chrome/mac/universal/dev/googlechromedev.dmg
   time: December 11, 2026 06:25 PM EST
   version: 161.0.8212.0
 extended:
   download_link: https://dl.google.com/chrome/mac/stable/accept_tos%3Dhttps%253A%252F%252Fwww.google.com%252Fintl%252Fen_ph%252Fchrome%252Fterms%252F%26_and_accept_tos%3Dhttps%253A%252F%252Fpolicies.google.com%252Fterms/googlechrome.pkg
-  time: December 15, 2026 09:47 PM EST
-  version: 156.0.8078.149
-last_updated: December 17, 2026 12:30 PM EST
+  time: December 17, 2026 07:39 PM EST
+  version: 156.0.8078.157
+last_updated: December 17, 2026 04:41 PM EST
 stable:
   download_link: https://dl.google.com/chrome/mac/stable/accept_tos%3Dhttps%253A%252F%252Fwww.google.com%252Fintl%252Fen_ph%252Fchrome%252Fterms%252F%26_and_accept_tos%3Dhttps%253A%252F%252Fpolicies.google.com%252Fterms/googlechrome.pkg
-  time: December 15, 2026 09:44 PM EST
-  version: 159.0.8154.108
+  time: December 17, 2026 07:37 PM EST
+  version: 159.0.8154.113
