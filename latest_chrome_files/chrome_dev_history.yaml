@@ -1,8 +1,13 @@
-last_updated: December 18, 2026 09:36 AM EST
+last_updated: December 18, 2026 02:25 PM EST
 releases:
+- version: 162.0.8222.0
+  release_date: December 18, 2026 04:39 PM
+  end_date: N/A
+  fraction: 100%
+  fraction_group: '15'
 - version: 161.0.8212.0
   release_date: December 11, 2026 06:25 PM
-  end_date: N/A
+  end_date: December 18, 2026 04:39 PM
   fraction: 100%
   fraction_group: '15'
 - version: 161.0.8198.0
