@@ -1,10 +1,17 @@
 {
-  "last_updated": "December 19, 2026 02:28 PM EST",
+  "last_updated": "December 19, 2026 05:42 PM EST",
   "releases": [
+    {
+      "version": "162.0.8227.1",
+      "release_date": "December 19, 2026 09:17 PM",
+      "end_date": "N/A",
+      "fraction": "100%",
+      "fraction_group": "1"
+    },
     {
       "version": "162.0.8226.1",
       "release_date": "December 19, 2026 10:55 AM",
-      "end_date": "N/A",
+      "end_date": "December 19, 2026 09:17 PM",
       "fraction": "100%",
       "fraction_group": "1"
     },
