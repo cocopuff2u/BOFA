@@ -45,7 +45,7 @@ We welcome community contributions—fork the repository, ask questions, or shar
 
 <sup>**Edge**: [**_Raw XML_**](latest_edge_files/edge_latest_versions.xml) [**_Raw YAML_**](latest_edge_files/edge_latest_versions.yaml) [**_Raw JSON_**](latest_edge_files/edge_latest_versions.json) | **Safari**: [**_Raw XML_**](latest_safari_files/safari_latest_versions.xml) [**_Raw YAML_**](latest_safari_files/safari_latest_versions.yaml) [**_Raw JSON_**](latest_safari_files/safari_latest_versions.json)</sup>
 
-<sup>_Last Updated: <code style="color : mediumseagreen">December 25, 2026 08:58 PM EST</code> (Automatically Updated every hour)_</sup>
+<sup>_Last Updated: <code style="color : mediumseagreen">December 26, 2026 03:15 AM EST</code> (Automatically Updated every hour)_</sup>
 
 </div>
 
@@ -80,11 +80,6 @@ We welcome community contributions—fork the repository, ask questions, or shar
 | **Safari** <br><br><b>Released:</b><br><em><code>April 26, 2021</code></em> | `14.1 (16611.1.21)` | `com.apple.Safari` | <div align="center"><a href="https://developer.apple.com/documentation/safari-release-notes/safari-14_1-release-notes"><img src=".github/images/safari.png" alt="Safari Release Notes" width="80"></a> |
 | **Safari** <br><br><b>Released:</b><br><em><code>March 24, 2020</code></em> | `13.1 (15609.1.20)` | `com.apple.Safari` | <div align="center"><a href="https://developer.apple.com/documentation/safari-release-notes/safari-13_1-release_notes"><img src=".github/images/safari.png" alt="Safari Release Notes" width="80"></a> |
 | **Safari** <br><br><b>Released:</b><br><em><code>March 25, 2019</code></em> | `12.1 (14607.1.40)` | `com.apple.Safari` | <div align="center"><a href="https://developer.apple.com/documentation/safari-release-notes/safari-12_1-release-notes"><img src=".github/images/safari.png" alt="Safari Release Notes" width="80"></a> |
-
-| **Browser** | **Version** | **CFBundle Identifier** | **Download** |
-|------------|-------------------|---------------------|------------|
-| **Safari Technology Preview <sup>(27)</sup>** <br><br><b>Post Date:</b><br><em><code>December 17, 2026</code></em> | `1` | `com.apple.SafariTechnologyPreview` | <div align="center"><a href="https://secure-appldnld.apple.com/STP/142-81601-20261217-d1190578-17d1-4bc5-b64b-8205bfecaf11/SafariTechnologyPreview.dmg"><img src=".github/images/safari_technology.png" alt="Download Safari Technology Preview <sup>(27)</sup>" width="80"></a></div> |
-| **Safari Technology Preview <sup>(26)</sup>** <br><br><b>Post Date:</b><br><em><code>December 17, 2026</code></em> | `1` | `com.apple.SafariTechnologyPreview` | <div align="center"><a href="https://secure-appldnld.apple.com/STP/142-81607-20261217-96e01198-321a-4189-b3fe-d0cac937b433/SafariTechnologyPreview.dmg"><img src=".github/images/safari_technology.png" alt="Download Safari Technology Preview <sup>(26)</sup>" width="80"></a></div> |
 
 
 ## Browser Settings Management

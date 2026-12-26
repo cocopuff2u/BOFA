@@ -1,5 +1,5 @@
 safari_versions:
-  last_updated: December 25, 2026 08:58 PM EST
+  last_updated: December 26, 2026 03:15 AM EST
   release:
   - os: BigSur
     version: 16.6.1
@@ -36,3 +36,8 @@ safari_versions:
     URL: https://swcdn.apple.com/content/downloads/00/50/142-84277-A_E96C5DVKEF/i78th3n02uue1jgdaknyum1di7dfv79h8m/Safari27.3.1SequoiaAuto.pkg
     Size: 236.99 MB
     PostDate: December 21, 2026 07:30 PM
+  Safari_Beta:
+    Name: Web
+    version: null
+    PostDate: null
+    URL: https://developer.apple.com/safari/

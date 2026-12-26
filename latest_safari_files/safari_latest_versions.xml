@@ -1,20 +1,6 @@
 <?xml version="1.0" ?>
 <safari_versions>
-  <last_updated>December 25, 2026 08:58 PM EST</last_updated>
-  <Safari_Technology_Preview>
-    <macos>27</macos>
-    <version>1</version>
-    <PostDate>December 17, 2026</PostDate>
-    <URL>https://secure-appldnld.apple.com/STP/142-81601-20261217-d1190578-17d1-4bc5-b64b-8205bfecaf11/SafariTechnologyPreview.dmg</URL>
-    <ReleaseNotes>https://developer.apple.com/documentation/ios-ipados-release-notes</ReleaseNotes>
-  </Safari_Technology_Preview>
-  <Safari_Technology_Preview>
-    <macos>26</macos>
-    <version>1</version>
-    <PostDate>December 17, 2026</PostDate>
-    <URL>https://secure-appldnld.apple.com/STP/142-81607-20261217-96e01198-321a-4189-b3fe-d0cac937b433/SafariTechnologyPreview.dmg</URL>
-    <ReleaseNotes>https://developer.apple.com/documentation/ios-ipados-release-notes</ReleaseNotes>
-  </Safari_Technology_Preview>
+  <last_updated>December 26, 2026 03:15 AM EST</last_updated>
   <release>
     <major_version>27</major_version>
     <full_version>27.3 (20626.1.17)</full_version>

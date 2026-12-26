@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <safari_versions>
-  <last_updated>December 25, 2026 08:58 PM EST</last_updated>
+  <last_updated>December 26, 2026 03:15 AM EST</last_updated>
   <release>
     <os>BigSur</os>
     <version>16.6.1</version>
@@ -50,4 +50,10 @@
     <Size>236.99 MB</Size>
     <PostDate>December 21, 2026 07:30 PM</PostDate>
   </release>
+  <Safari_Beta>
+    <Name>Web</Name>
+    <version/>
+    <PostDate/>
+    <URL>https://developer.apple.com/safari/</URL>
+  </Safari_Beta>
 </safari_versions>
