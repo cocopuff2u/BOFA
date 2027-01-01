@@ -1,6 +1,6 @@
 {
     "EdgeInsiderVersions": {
-        "last_updated": "December 31, 2026 02:22 PM EST",
+        "last_updated": "December 31, 2026 08:05 PM EST",
         "Version": [
             {
                 "Channel": "current",
@@ -10,9 +10,9 @@
             },
             {
                 "Channel": "canary",
-                "Date": "December 30, 2026 01:11 PM EST",
-                "Location": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0df2e3a1-85d8-40a4-ac7b-205fa453e21b/MicrosoftEdgeCanary-162.0.4496.0.pkg",
-                "Version": "162.0.4496.0"
+                "Date": "December 31, 2026 10:12 PM EST",
+                "Location": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e3f78403-0f6b-445e-bd64-2a0ee718eedb/MicrosoftEdgeCanary-162.0.4499.0.pkg",
+                "Version": "162.0.4499.0"
             },
             {
                 "Channel": "dev",

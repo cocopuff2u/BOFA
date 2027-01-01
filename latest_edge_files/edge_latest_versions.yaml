@@ -1,14 +1,14 @@
 EdgeInsiderVersions:
-  last_updated: December 31, 2026 02:22 PM EST
+  last_updated: December 31, 2026 08:05 PM EST
   Version:
   - Channel: current
     Date: December 18, 2026 06:12 PM EST
     Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d3586723-8888-478a-885c-4655671a1ae1/MicrosoftEdge-159.0.4402.72.pkg
     Version: 159.0.4402.72
   - Channel: canary
-    Date: December 30, 2026 01:11 PM EST
-    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/0df2e3a1-85d8-40a4-ac7b-205fa453e21b/MicrosoftEdgeCanary-162.0.4496.0.pkg
-    Version: 162.0.4496.0
+    Date: December 31, 2026 10:12 PM EST
+    Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e3f78403-0f6b-445e-bd64-2a0ee718eedb/MicrosoftEdgeCanary-162.0.4499.0.pkg
+    Version: 162.0.4499.0
   - Channel: dev
     Date: December 30, 2026 10:02 PM EST
     Location: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d1b0dc2c-e593-424c-9cd4-b11a90127441/MicrosoftEdgeDev-161.0.4469.28.pkg
