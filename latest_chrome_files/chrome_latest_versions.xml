@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <mac_versions>
-  <last_updated>January 01, 2027 04:08 AM EST</last_updated>
+  <last_updated>January 01, 2027 12:52 PM EST</last_updated>
   <stable>
     <version>159.0.8154.113</version>
     <release_time>December 17, 2026 07:37 PM EST</release_time>
@@ -22,13 +22,13 @@
     <download_link>https://dl.google.com/chrome/mac/universal/dev/googlechromedev.dmg</download_link>
   </dev>
   <canary>
-    <version>162.0.8251.0</version>
-    <release_time>December 31, 2026 08:17 PM EST</release_time>
+    <version>162.0.8252.0</version>
+    <release_time>January 01, 2027 09:14 AM EST</release_time>
     <download_link>https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg</download_link>
   </canary>
   <canary_asan>
-    <version>162.0.8251.1</version>
-    <release_time>December 31, 2026 09:25 PM EST</release_time>
+    <version>162.0.8252.1</version>
+    <release_time>January 01, 2027 10:23 AM EST</release_time>
     <download_link>https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg</download_link>
   </canary_asan>
 </mac_versions>
