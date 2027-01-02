@@ -1,8 +1,13 @@
-last_updated: January 01, 2027 11:28 PM EST
+last_updated: January 02, 2027 06:53 AM EST
 releases:
+- version: 162.0.8254.1
+  release_date: January 02, 2027 10:06 AM
+  end_date: N/A
+  fraction: 100%
+  fraction_group: '1'
 - version: 162.0.8253.1
   release_date: January 01, 2027 09:07 PM
-  end_date: N/A
+  end_date: January 02, 2027 10:06 AM
   fraction: 100%
   fraction_group: '1'
 - version: 162.0.8252.1

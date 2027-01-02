@@ -1,10 +1,17 @@
 <?xml version="1.0" ?>
 <releases>
-  <last_updated>January 01, 2027 11:28 PM EST</last_updated>
+  <last_updated>January 02, 2027 06:53 AM EST</last_updated>
+  <release>
+    <version>162.0.8254.0</version>
+    <release_date>January 02, 2027 09:22 AM</release_date>
+    <end_date>N/A</end_date>
+    <fraction>100%</fraction>
+    <fraction_group>2</fraction_group>
+  </release>
   <release>
     <version>162.0.8253.0</version>
     <release_date>January 01, 2027 08:17 PM</release_date>
-    <end_date>N/A</end_date>
+    <end_date>January 02, 2027 09:22 AM</end_date>
     <fraction>100%</fraction>
     <fraction_group>2</fraction_group>
   </release>
